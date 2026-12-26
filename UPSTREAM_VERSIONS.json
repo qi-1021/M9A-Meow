@@ -7,14 +7,14 @@
       "name": "M9A (Assistant For Reverse: 1999)",
       "repository": "https://github.com/MAA1999/M9A",
       "path": "upstream/m9a",
-      "pinned_commit": "092d6ba445b87c4887e3ede3b7f33c3f49c590bc",
-      "pinned_tag": "v4.12.1-2-g092d6ba4",
+      "pinned_commit": "9f4be6d22ebe688165b3af3475413686745bd94b",
+      "pinned_tag": "v4.17.0-1-g9f4be6d2",
       "description": "上游业务资源仓库，提供 interface.json、tasks、resource、多渠道服适配及 Python Agent"
     },
     "maa_framework": {
       "name": "MaaFramework",
       "repository": "https://github.com/MaaXYZ/MaaFramework",
-      "pinned_release": "v5.14.3",
+      "pinned_release": "v6.0.0",
       "compatible_releases": [
         "v5.13.1",
         "v5.14.0"
